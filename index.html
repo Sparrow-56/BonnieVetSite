@@ -42,8 +42,7 @@
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 20px 5%; display: flex; align-items: center; justify-content: space-between; transition: background var(--ease), padding var(--ease), box-shadow var(--ease); }
     nav.scrolled { background: rgba(30,52,95,0.97); padding: 13px 5%; box-shadow: 0 4px 30px rgba(10,20,40,0.3); backdrop-filter: blur(12px); }
     .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-    .logo-mark { width: 42px; height: 42px; background: var(--maroon); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .logo-mark svg { width: 22px; height: 22px; fill: white; }
+    .logo-svg { flex-shrink: 0; }
     .logo-text strong { display: block; color: white; font-size: 0.9rem; font-weight: 800; line-height: 1.1; }
     .logo-text span { color: rgba(255,255,255,0.5); font-size: 0.63rem; font-weight: 500; letter-spacing: 0.6px; text-transform: uppercase; }
     .nav-links { display: flex; align-items: center; gap: 26px; list-style: none; }
@@ -268,9 +267,18 @@
 <!-- NAV -->
 <nav id="navbar">
   <a class="logo" href="#hero">
-    <div class="logo-mark">
-      <svg viewBox="0 0 24 24" fill="white"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
-    </div>
+    <svg class="logo-svg" viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+      <!-- house outline -->
+      <path d="M24 6L4 20h3v20h34V20h3L24 6z" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+      <!-- dog (left): body + head -->
+      <ellipse cx="16" cy="35.5" rx="5" ry="4" fill="white"/>
+      <circle cx="16" cy="29" r="4" fill="white"/>
+      <!-- cat (right): body + head + ears -->
+      <ellipse cx="32" cy="35.5" rx="5" ry="4" fill="white"/>
+      <circle cx="32" cy="29" r="4" fill="white"/>
+      <polygon points="28.5,24 31,28.5 33.5,24" fill="white"/>
+      <polygon points="30.5,24 33,28.5 35.5,24" fill="white"/>
+    </svg>
     <div class="logo-text">
       <strong>Dr. Bonnie's</strong>
       <span>Mobile Veterinary Care</span>
